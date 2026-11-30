@@ -1,6 +1,6 @@
 # CORE LABS Studio (v0.5.34)
 
-**Lightweight, 100% offline, portable Windows x64 hardware telemetry and sensor panel application for TURZX USB IPS displays.**
+Lightweight, 100% offline, portable Windows x64 hardware telemetry and sensor panel software alternative for TURZX 9.2" USB IPS displays (1920x462, 1CBE:0092) powered by PresentMon and PawnIO.
 
 No installer. No cloud account. No subscription. No background bloat.
 
