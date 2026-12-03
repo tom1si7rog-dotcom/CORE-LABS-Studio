@@ -100,6 +100,16 @@ Get-FileHash .\CORE_LABS_0.5.34_STUDIO_WINDOWS_X64_PORTABLE.zip -Algorithm SHA25
 Expected `SHA-256` (`CORE_LABS_0.5.34_STUDIO_WINDOWS_X64_PORTABLE.zip`):
 `c322abb22a4e0de812b90a2d635b0b2f8fcfddb6c2b085456993e5c090612836`
 
+. FULL CPU & MOTHERBOARD SENSORS (PAWNIO DRIVER)
+
+- CORE LABS Studio displays GPU and basic system metrics immediately, but reading full CPU temperatures/power, motherboard sensors, and RAM temperatures requires the free, open-source, digitally signed PawnIO driver (not included natively in Windows 11).
+
+- Install PawnIO once from the official website (https://pawnio.eu) or via Terminal / Command Prompt:
+  winget install namazso.PawnIO
+
+- If PawnIO is already installed for another monitoring tool (such as FanControl or LibreHardwareMonitor), no extra step is needed.
+
+- After installation, restart CORE_LABS.exe as administrator for all hardware sensors to appear.
 
 ## Support & Feedback
 
